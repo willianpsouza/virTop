@@ -1,0 +1,43 @@
+# Binários compilados
+virttop
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+build/
+dist/
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output do go coverage tool
+*.out
+coverage.html
+
+# Arquivos de dependências
+go.sum
+vendor/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Arquivos temporários
+tmp/
+temp/
+*.tmp
+*.log
+
+# Build artifacts
+*.o
+*.a
+*.so
+
+# Arquivos específicos do sistema
+.env
+.env.local
